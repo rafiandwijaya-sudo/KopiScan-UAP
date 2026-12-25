@@ -1,6 +1,6 @@
 # ☕ KopiScan: Klasifikasi Penyakit Daun Kopi Menggunakan CNN dan MobileNetV2
 
-[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://GANTI-DENGAN-LINK-STREAMLIT-ANDA.streamlit.app)
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](http://localhost:8501/)
 ![Python](https://img.shields.io/badge/Python-3.10--3.12-blue)
 ![PyTorch](https://img.shields.io/badge/Framework-PyTorch-EE4C2C)
 ![Accuracy](https://img.shields.io/badge/Test%20Accuracy-88.15%25-2D6A4F)
