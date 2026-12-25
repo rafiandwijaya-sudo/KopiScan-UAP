@@ -16,6 +16,10 @@
     "Miner",
     "Phoma"
   ],
+  "ensemble_weights": {
+    "cnn_custom": 0.15,
+    "mobilenetv2": 0.85
+  },
   "models": [
     {
       "model": "CNN Custom",
@@ -25,7 +29,25 @@
       "macro_f1": 0.870741,
       "weighted_f1": 0.882529,
       "params": 1240549
+    },
+    {
+      "model": "MobileNetV2",
+      "accuracy": 0.965759,
+      "macro_precision": 0.962122,
+      "macro_recall": 0.976288,
+      "macro_f1": 0.968684,
+      "weighted_f1": 0.965793,
+      "params": 2553349
+    },
+    {
+      "model": "Ensemble (0.15 CNN + 0.85 MobileNetV2)",
+      "accuracy": 0.964881,
+      "macro_precision": 0.961554,
+      "macro_recall": 0.975812,
+      "macro_f1": 0.968128,
+      "weighted_f1": 0.964916,
+      "params": 3793898
     }
   ],
-  "note": "Training dihentikan atas permintaan pengguna setelah Model 1 (CNN Custom) selesai."
+  "elapsed_seconds_mobilenetv2": 1202.8
 }

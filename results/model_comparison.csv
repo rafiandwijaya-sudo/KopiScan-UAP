@@ -1,2 +1,4 @@
 model,accuracy,macro_precision,macro_recall,macro_f1,weighted_f1,params
 CNN Custom,0.881475,0.849632,0.900293,0.870741,0.882529,1240549
+MobileNetV2,0.965759,0.962122,0.976288,0.968684,0.965793,2553349
+Ensemble (0.15 CNN + 0.85 MobileNetV2),0.964881,0.961554,0.975812,0.968128,0.964916,3793898
