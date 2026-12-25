@@ -1,0 +1,31 @@
+{
+  "framework": "PyTorch",
+  "device_trained": "NVIDIA GeForce GTX 1650",
+  "seed": 42,
+  "image_size": [
+    224,
+    224
+  ],
+  "train_samples": 3648,
+  "val_samples": 913,
+  "test_samples": 1139,
+  "class_names": [
+    "Cerscospora",
+    "Healthy",
+    "Leaf_Rust",
+    "Miner",
+    "Phoma"
+  ],
+  "models": [
+    {
+      "model": "CNN Custom",
+      "accuracy": 0.881475,
+      "macro_precision": 0.849632,
+      "macro_recall": 0.900293,
+      "macro_f1": 0.870741,
+      "weighted_f1": 0.882529,
+      "params": 1240549
+    }
+  ],
+  "note": "Training dihentikan atas permintaan pengguna setelah Model 1 (CNN Custom) selesai."
+}

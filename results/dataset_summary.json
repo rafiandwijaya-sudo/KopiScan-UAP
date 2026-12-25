@@ -1,0 +1,43 @@
+{
+  "raw_total": 60535,
+  "total_unique": 5700,
+  "total_train": 4561,
+  "total_test": 1139,
+  "classes": [
+    {
+      "Kelas": "Cerscospora",
+      "File Mentah": 7681,
+      "Unik": 322,
+      "Train": 258,
+      "Test": 64
+    },
+    {
+      "Kelas": "Healthy",
+      "File Mentah": 19483,
+      "Unik": 562,
+      "Train": 450,
+      "Test": 112
+    },
+    {
+      "Kelas": "Leaf_Rust",
+      "File Mentah": 8836,
+      "Unik": 1542,
+      "Train": 1234,
+      "Test": 308
+    },
+    {
+      "Kelas": "Miner",
+      "File Mentah": 17478,
+      "Unik": 2099,
+      "Train": 1679,
+      "Test": 420
+    },
+    {
+      "Kelas": "Phoma",
+      "File Mentah": 7057,
+      "Unik": 1175,
+      "Train": 940,
+      "Test": 235
+    }
+  ]
+}

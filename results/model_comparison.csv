@@ -1,0 +1,2 @@
+model,accuracy,macro_precision,macro_recall,macro_f1,weighted_f1,params
+CNN Custom,0.881475,0.849632,0.900293,0.870741,0.882529,1240549
