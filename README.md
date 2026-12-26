@@ -223,8 +223,7 @@ KopiScan_UAP/
 
 ---
 
-## Ringkasan Tanya Jawab untuk Presentasi Asisten
-
+## Pertanyaan 
 1. **Mengapa menghapus duplikat dari 60.535 menjadi 5.700 gambar?**
    Agar tidak terjadi *data leakage* (gambar identik masuk ke `train` sekaligus `test`). Setelah dibersihkan dengan hash MD5, tersisa 5.700 gambar unik yang tetap memenuhi syarat minimal ≥ 5.000 gambar.
 2. **Mengapa MobileNetV2 (96,58%) jauh mengungguli CNN Custom (88,15%)?**
