@@ -1,6 +1,6 @@
 # ☕ KopiScan: Klasifikasi Penyakit Daun Kopi Menggunakan CNN dan MobileNetV2
 
-[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://GANTI-DENGAN-LINK-STREAMLIT-ANDA.streamlit.app)
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://kopiscan-uap-4xwokhu3yn7ieehbbew7cb.streamlit.app/)
 ![Python](https://img.shields.io/badge/Python-3.10--3.12-blue)
 ![PyTorch](https://img.shields.io/badge/Framework-PyTorch-EE4C2C)
 ![MobileNetV2 Accuracy](https://img.shields.io/badge/MobileNetV2%20Accuracy-96.58%25-2D6A4F)
@@ -179,7 +179,7 @@ Skrip otomatis mendeteksi GPU CUDA (atau *fallback* ke CPU), menyimpan model ke 
 
 ## e. Tautan Demo Langsung
 
-- **Aplikasi Web (Streamlit Community Cloud):** [https://GANTI-DENGAN-LINK-STREAMLIT-ANDA.streamlit.app](https://GANTI-DENGAN-LINK-STREAMLIT-ANDA.streamlit.app) *(perbarui URL ini setelah klik Deploy di Streamlit Cloud)*
+- **Aplikasi Web (Streamlit Community Cloud):** [https://kopiscan-uap-4xwokhu3yn7ieehbbew7cb.streamlit.app/](https://kopiscan-uap-4xwokhu3yn7ieehbbew7cb.streamlit.app/)
 - **Repositori GitHub:** [https://github.com/rafiandwijaya-sudo/KopiScan-UAP](https://github.com/rafiandwijaya-sudo/KopiScan-UAP)
 
 ---
