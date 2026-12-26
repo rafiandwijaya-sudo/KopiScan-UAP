@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.venv/
+.pip_cache/
+.pdm-python
+.ipynb_checkpoints/
+
+# Dataset mentah & arsip besar (jangan di-commit ke GitHub)
+KopiScan_Dataset/
+New folder/
+*.zip
+*.tar.gz
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Secret Streamlit
+.streamlit/secrets.toml
